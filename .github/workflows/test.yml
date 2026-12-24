@@ -26,5 +26,5 @@ jobs:
           scoop install .\bucket\envhound.json
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           envhound --version
-          envhound why envhound
+          envhound path
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
